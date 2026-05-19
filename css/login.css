@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fdfbf7 0%, #eae5d9 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px; 
+    padding: 45px 35px;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(201, 160, 59, 0.1);
+    border: 1px solid rgba(201, 160, 59, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dekorasi Garis Emas Tipis di Bagian Atas Card */
+.container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #e5c158, #c9a03b, #e5c158);
+}
+
+.judul {
+    color: #1e252b;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+}
+
+.error {
+    background-color: #fff1f2;
+    color: #e11d48;
+    padding: 12px 15px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    border: 1px solid #ffe4e6;
+    text-align: center;
+    animation: shake 0.4s ease-in-out;
+}
+
+/* kata & Label */
+.kata {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.kata label {
+    color: #4a5568;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* 7. Desain Kolom Isian (Kotak Input Email & Password) */
+.kata input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid #eae4d3;
+    border-radius: 12px;
+    background-color: #fdfbf7;
+    font-size: 14px;
+    color: #1e252b;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.kata input:focus {
+    border-color: #c9a03b;
+    background-color: #ffffff;
+    box-shadow: 0 0 8px rgba(201, 160, 59, 0.25);
+}
+
+.kata input::placeholder {
+    color: #a0aec0;
+    font-size: 13px;
+}
+
+.btn-login-wedding {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #f3d57a 0%, #e6bf5d 100%);
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(201, 160, 59, 0.35);
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px; /* Jarak antara emoji ✨ dan teks */
+    margin-top: 10px;
+}
+
+.btn-login-wedding:hover {
+    animation: goyang 0.5s infinite;
+    border: 2px solid #c9a03b;
+    background: #ffffff;
+    color: #c9a03b;
+    box-shadow: 0 8px 25px rgba(201, 160, 59, 0.5);
+}
+
+.btn-login-wedding .icon {
+    font-size: 16px;
+}
+
+/* Animasi Goyang Tombol saat Di-hover */
+@keyframes goyang {
+    0% { transform: rotate(0deg); }
+    20% { transform: rotate(-1.5deg); }
+    40% { transform: rotate(1.5deg); }
+    60% { transform: rotate(-1.5deg); }
+    80% { transform: rotate(1.5deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Animasi Getar saat Eror Muncul */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+@media screen and (max-width: 400px) {
+    .container {
+        padding: 35px 20px;
+        border-radius: 20px;
+    }
+    .title {
+        font-size: 21px;
+    }
+}

@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fdfbf7 0%, #eae5d9 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px; /* Ramping dan proporsional untuk form */
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(201, 160, 59, 0.08);
+    border: 1px solid rgba(201, 160, 59, 0.15);
+}
+
+h1 {
+    color: #1e252b;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column; /* Menyusun label dan input otomatis ke bawah */
+    color: #4a5568;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: capitalize; /* Otomatis huruf kapital di depan kata */
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 6px;
+    margin-bottom: 20px; /* Jarak otomatis agar rapi tanpa <br> */
+    border: 1px solid #eae4d3;
+    border-radius: 10px;
+    background-color: #fdfbf7;
+    font-size: 14px;
+    color: #1e252b;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="password"]:focus {
+    border-color: #c9a03b;
+    background-color: #ffffff;
+    box-shadow: 0 0 8px rgba(201, 160, 59, 0.2);
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #e5c158 0%, #c9a03b 100%);
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 50px; /* Bentuk kapsul modern */
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(201, 160, 59, 0.3);
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+}
+
+button[type="submit"]:hover {
+    animation: goyang 0.5s infinite;
+    border: 2px solid #c9a03b;
+    background: #ffffff;
+    color: #c9a03b;
+    box-shadow: 0 6px 20px rgba(201, 160, 59, 0.5);
+}
+
+@keyframes goyang {
+    0% { transform: rotate(0deg); }
+    20% { transform: rotate(-2.5deg); }
+    40% { transform: rotate(2.5deg); }
+    60% { transform: rotate(-2.5deg); }
+    80% { transform: rotate(2.5deg); }
+    100% { transform: rotate(0deg); }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+        border-radius: 16px;
+    }
+    h1 {
+        font-size: 22px;
+    }
+}

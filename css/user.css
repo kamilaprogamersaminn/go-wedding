@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fdfbf7 0%, #eae5d9 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 950px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(201, 160, 59, 0.08); /* Kilau emas tipis */
+    border: 1px solid rgba(201, 160, 59, 0.15);
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #faf8f5;
+    padding: 12px 20px;
+    border-radius: 50px; /* untuk melengkung */
+    margin-bottom: 30px;
+    border: 1px solid #eae4d3;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #4a5568;
+    font-weight: 600;
+    font-size: 14px;
+    margin-right: 15px;
+    padding: 8px 20px;
+    border-radius: 50px;
+    transition: 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #c9a03b;
+    color: white;
+}
+
+h1 {
+    color: #1e252b;
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.btn-logout, a[href="tambah2.php"] {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 11px 24px;
+    border-radius: 50px; /*untuk melengkung*/
+    display: inline-block;
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-logout {
+    background: #64748b;
+    color: white;
+    box-shadow: 0 4px 15px rgba(100, 116, 139, 0.2);
+}
+
+a[href="tambah2.php"] {
+    float: right;
+    background: linear-gradient(135deg, #e5c158 0%, #c9a03b 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(201, 160, 59, 0.3);
+}
+
+.btn-logout:hover {
+    animation: goyang 0.5s infinite;
+    border: 2px solid #64748b;
+    background: #ffffff;
+    color: #64748b;
+}
+
+a[href="tambah2.php"]:hover {
+    animation: goyang 0.5s infinite;
+    border: 2px solid #c9a03b;
+    background: #ffffff;
+    color: #c9a03b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    clear: both;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(211, 206, 206, 0.313);
+}
+
+th {
+    background-color: #1e252b; 
+    color: #e5c158; 
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 3px solid #e5c158;
+}
+
+/* Isi Baris Tabel */
+td {
+    padding: 16px 20px;
+    color: #4a5568;
+    font-size: 14px;
+    background-color: #fff;
+    border-bottom: 1px solid #f7f5f0;
+}
+
+/* Efek Baris Selang-Seling Cream */
+tr:nth-child(even) td {
+    background-color: #fdfbf7;
+}
+
+tr:hover td {
+    background-color: #fffdf0;
+    color: #1e252b;
+    transition: all 0.2s ease;
+}
+
+td a {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 20px; /* Melengkung cantik */
+    font-size: 13px;
+    margin-right: 5px;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+td a[href^="edit2.php"] {
+    background-color: #f1f5f9;
+    color: #1e252b;
+    border: 1px solid #cbd5e1;
+}
+td a[href^="edit2.php"]:hover {
+    background-color: #1e252b;
+    color: white;
+}
+
+td a[href^="hapus2.php"] {
+    background-color: #fee2e2;
+    color: #ef4444;
+}
+td a[href^="hapus2.php"]:hover {
+    background-color: #ef4444;
+    color: white;
+}
+
+@keyframes goyang {
+    0% { transform: rotate(0deg); }
+    20% { transform: rotate(-2.5deg); }
+    40% { transform: rotate(2.5deg); }
+    60% { transform: rotate(-2.5deg); }
+    80% { transform: rotate(2.5deg); }
+    100% { transform: rotate(0deg); }
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        padding: 25px 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        border-radius: 20px;
+        gap: 10px;
+        padding: 2px;
+    }
+    
+    .menu a {
+        margin: 3px 0;
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .btn-logout, a[href="tambah2.php"] {
+        float: none;
+        display: inline-block;
+        width: 48%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    a[href="tambah2.php"] {
+        margin-left: 2%;
+    }
+
+    /* menghilangkan tabel th di HP */
+    table tr:first-child {
+        display: none !important;
+    }
+
+    /* Mengubah baris data tabel menjadi bentuk KARTU UNDANGAN */
+    table, tbody, td, tr {
+        display: block;
+        width: 100%;
+    }
+
+    tr {
+        background: #ffffff;
+        border: 1px solid #eae4d3;
+        border-radius: 14px;
+        margin-bottom: 18px;
+        padding: 15px;
+        box-shadow: 0 4px 12px rgba(201, 160, 59, 0.05);
+    }
+
+    td {
+        border: none;
+        border-bottom: 1px dashed #f5efe0;
+        position: relative;
+        padding-left: 45%;
+        text-align: right;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    td:last-child {
+        border-bottom: none;
+        padding-top: 15px;
+    }
+
+    /* Memunculkan penanda data cantik di sebelah kiri */
+    td:nth-of-type(1):before { content: "ID Admin :"; }
+    td:nth-of-type(2):before { content: "Nama :"; }
+    td:nth-of-type(3):before { content: "Email :"; }
+    td:nth-of-type(4):before { content: "Password :"; }
+    td:nth-of-type(5):before { content: "Aksi :"; }
+
+    td:before {
+        position: absolute;
+        left: 15px;
+        width: 40%;
+        text-align: left;
+        font-weight: 700;
+        color: #c9a03b; 
+    }
+}
