@@ -19,7 +19,7 @@
                 $_SESSION['user'] = $user['nama'];
                 $_SESSION['id']   = $user['id'];
 
-                header("Location: index.php");
+                header("Location: user/data_user.php");
                 exit;
 
             } else {
@@ -47,56 +47,47 @@
    
 </head>
 <body>
-
     <div class="container">
 
-        <h1 class="judul">
-            /LOGIN ADMIN/
-        </h1>
+            <h1 class="judul">
+                /LOGIN ADMIN/
+            </h1>
 
-        
-        <?php if ($error): ?>
-            <div class="error">
-                <?= $error; ?>
-            </div>
-        <?php endif; ?>
+            
+            <?php if ($error): ?>
+                <div class="error">
+                    <?= $error; ?>
+                </div>
+            <?php endif; ?>
 
-        <form method="POST">
+            <form method="POST">
 
-            <div class="kata">
-                <label>Email</label>
+                    <div class="kata">
+                        <label>Email</label>
 
-                <input 
-                    type="email"
-                    name="email"
-                    placeholder="example@mail.com"
-                    required
-                >
-            </div>
+                        <input 
+                            type="email"
+                            name="email"
+                            placeholder="example@mail.com"
+                            required
+                        >
+                    </div>
 
-            <div class="kata">
-                <label>Password</label>
+                    <div class="kata">
+                        <label>Password</label>
 
-                <input 
-                    type="password"
-                    name="password"
-                    placeholder="••••••••"
-                    required
-                >
-            </div>
+                        <input 
+                            type="password"
+                            name="password"
+                            placeholder="••••••••"
+                            required
+                        >
+                    </div>
 
-            <button type="submit" class="btn-login-wedding">
-                <span class="icon"></span> LOGIN
-            </button>
-        </a>
-
-            </button>
-
-
-        </form>
-
-       
+                    <button type="submit" class="btn-login-wedding">
+                        <span class="icon"></span> LOGIN
+                    </button>
+            </form>
     </div>
-
 </body>
 </html>

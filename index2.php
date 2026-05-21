@@ -40,12 +40,12 @@
         <h1>Kafila & Hafan</h1>
 
         <div class="section">
-            <span class="name">Kafila aruni maheswari</span>
+            <span class="name">Kafila Aruni Maheswari</span>
             <p>Putri tercinta dari Bapak Mansyur Al Fatih & Ibu Khadijah Azzahra</p>
             
             <p class="and">dengan</p>
             
-            <span class="name">Hafan arshaka</span>
+            <span class="name">Hafan Arshaka</span>
             <p>Putra tercinta dari Bapak Abdurrohman Wahid & Ibu Azizah Hanum</p>
         </div>
 
@@ -54,7 +54,7 @@
     <div class="gallery">
         <img src="img/nikah.png" alt="Momen 1">
         <img src="img/yoo.png" alt="Momen 2">
-        <img src="img/yah.png" alt="Momen 3">
+        <img src="img/yy.jpg" alt="Momen 3">
         <img src="img/yii.png" alt="Momen 4">
     </div>
 </div>
@@ -103,7 +103,7 @@
                     <label>Ucapan & Do'a</label>
                     <textarea name="pesan" placeholder="Berikan ucapan terbaik Anda" required></textarea>
                 </div>
-                <button type="submit" name="simpan" class="btn-kirim">Kirim Ucapan</button>
+                <button type="submit" name="simpan" class="btn-kirim">Konfirmasi</button>
             </form>
         </div>
 

@@ -11,10 +11,8 @@
     <link rel="stylesheet" href="../css/tambahus.css">
 </head>
 <body>
-    </head>
-<body>
     <div class="container">
-        <h1>Tambah Data</h1>
+            <h1>Tambah Data</h1>
             <form method="post">
                 nama :<input type="text" name='nama'><br><br>
                 email :<input type="text" name='email'><br><br>
@@ -22,20 +20,19 @@
 
                 <button type="submit" name="simpan">simpan</button>
             </form>
+    
+
+            <?php
+            if(isset($_POST['simpan'])){
+                mysqli_query($conn, "INSERT INTO data_user (nama, email, password) VALUES (
+                '$_POST[nama]',
+                '$_POST[email]',
+                '$_POST[password]'
+                )");
+
+                header("location: data_user.php");
+            }
+            ?>
     </div>
-</body>
-</html>
-
-<?php
-if(isset($_POST['simpan'])){
-    mysqli_query($conn, "INSERT INTO data_user (nama, email, password) VALUES (
-    '$_POST[nama]',
-    '$_POST[email]',
-    '$_POST[password]'
-    )");
-
-    header("location: data_user.php");
- }
-?>
 </body>
 </html>
