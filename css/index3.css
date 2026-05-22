@@ -106,32 +106,39 @@ tr:hover td {
 
 @media screen and (max-width: 600px) {
     .container {
-        padding: 25px 15px;
+        padding: 20px 12px;
     }
 
     h1 {
         display: block;
         text-align: center;
-        margin-bottom: 15px;
+        margin-bottom: 20px;
+        font-size: 24px;
     }
     
+    /* TOMBOL KELUAR: Dibuat lebih manis, tidak lebar penuh agar tidak dominan */
     a {
         float: none;
         display: block;
         text-align: center;
-        margin-bottom: 30px;
-        width: 100%;
+        margin: 0 auto 25px auto;
+        width: 60%; /* Dikurangi dari 100% agar lebih proporsional */
+        max-width: 200px;
+        padding: 10px 0;
+        border-radius: 20px;
+        box-sizing: border-box;
     }
 
-    /* SAKTI: Menghilangkan baris header pertama agar kotak biru/gelap tidak muncul di HP */
+    /* MENYEMBUNYIKAN HEADER TABEL ASLI */
     table tr:first-child {
         display: none !important;
     }
 
-    /* Mengubah baris data tabel menjadi bentuk KARTU UNDANGAN */
+    /* MENGUBAH TABEL MENJADI BENTUK KARTU */
     table, tbody, td, tr {
         display: block;
         width: 100%;
+        box-sizing: border-box;
     }
 
     tr {
@@ -143,6 +150,7 @@ tr:hover td {
         box-shadow: 0 4px 12px rgba(201, 160, 59, 0.05);
     }
 
+    /* STYLE UMUM BARIS DATA (Kolom 1 sampai 4) */
     td {
         border: none;
         border-bottom: 1px dashed #f5efe0;
@@ -151,26 +159,43 @@ tr:hover td {
         text-align: right;
         padding-top: 12px;
         padding-bottom: 12px;
+        font-size: 14px;
     }
 
     td:last-child {
         border-bottom: none;
     }
 
-    /* Memunculkan penanda data cantik di sebelah kiri */
+    /* STYLE UMUM LABEL EMAS DI SEBELAH KIRI */
+    td:before {
+        position: absolute;
+        left: 15px;
+        top: 12px;
+        width: 40%;
+        text-align: left;
+        font-weight: 700;
+        color: #c9a03b; /* Warna emas */
+    }
+
+    /* DEKLARASI TEKS LABEL KARTU */
     td:nth-of-type(1):before { content: "ID Tamu :"; }
     td:nth-of-type(2):before { content: "Nama Tamu :"; }
     td:nth-of-type(3):before { content: "Jumlah :"; }
     td:nth-of-type(4):before { content: "Kehadiran :"; }
     td:nth-of-type(5):before { content: "Do'a & Restu :"; }
 
-    /* Gaya tulisan penanda kiri */
-    td:before {
+    /* KHUSUS KOLOM 5: DO'A & RESTU (Dipindah ke bawah agar tidak tertimpa) */
+    td:nth-of-type(5) {
+        text-align: left;       /* Teks doa jadi rata kiri */
+        padding-left: 15px;     /* Menjauh dari tepi kiri kartu */
+        padding-top: 38px;      /* Memberi ruang di atas agar tidak ditabrak label */
+    }
+
+    /* KHUSUS LABEL DO'A & RESTU */
+    td:nth-of-type(5):before {
         position: absolute;
+        top: 12px;              /* Tetap di atas */
         left: 15px;
-        width: 40%;
-        text-align: left;
-        font-weight: 700;
-        color: #c9a03b; /* Teks panduan warna emas */
+        width: 100%;            /* Lebar penuh agar teks di bawahnya aman */
     }
 }
