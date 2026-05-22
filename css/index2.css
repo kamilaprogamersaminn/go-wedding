@@ -157,6 +157,7 @@ hr{
 /* form tamu */
 .tamu{
     margin-bottom: 20px;
+    color: #222;
 }
 
 .tamu h2{
@@ -198,6 +199,12 @@ select:focus,
 textarea:focus{
     border-color: #d4af37;
     box-shadow: 0 0 10px rgba(212,175,55,0.3);
+}
+
+/* Memaksa teks di dalam pilihan select menjadi warna gelap */
+.tamu select option {
+    color: #333333 !important;
+    background-color: #ffffff;
 }
 
 /* textarea */
