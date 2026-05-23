@@ -67,12 +67,11 @@
 
         <div class="akad">
             <h3>ACARA AKAD & RESEPSI</h3>
-            <div class="date">RABU, 05 MEI 2032</div>
+            <div class="date">RABU, 05 MEI 2026</div>
             <p>
                 <strong>Pukul:</strong> 09.00 WIB - Selesai<br>
                 <strong>Bertempat di:</strong><br>
                 Kediaman Mempelai Wanita<br>
-                Jl. Contoh Alamat No. 123, Kota Anda
             </p>
             <a href="https://www.google.com/maps/place/The+Westin+Jakarta/@-6.2237501,102.2196029,7z/data=!4m10!1m2!2m1!1sthe+westin!3m6!1s0x2e69f3f1144aa5e5:0x55b5886634b5a317!8m2!3d-6.2237501!4d106.8338607!15sCgp0aGUgd2VzdGluIgOIAQFaDCIKdGhlIHdlc3RpbpIBBWhvdGVs4AEA!16s%2Fg%2F11ckvvj713?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn-lokasi">📍 Lihat Lokasi </a>
         </div>
