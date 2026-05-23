@@ -19,29 +19,29 @@
 
         <div class="isi">
     
-            <p class="selamat">THE WEDDING OF</p>
-            
-            <h1 class="nama">Kafila & Hafan</h1>
+                <p class="selamat">THE WEDDING OF</p>
+                
+                <h1 class="nama">Kafila & Hafan</h1>
 
-            
-            
-            <div class="kotak-tanggal">
-                <span>Rabu</span>
-                <span class="tanggal"></span>
-                <span>05</span>
-                <span class="tanggal"></span>
-                <span>MEI</span>
-                <span class="tanggal"></span>
-                <span>2032</span>
-            </div>
+                
+                
+                <div class="kotak-tanggal">
+                    <span>Rabu</span>
+                    <span class="tanggal"></span>
+                    <span>05</span>
+                    <span class="tanggal"></span>
+                    <span>MEI</span>
+                    <span class="tanggal"></span>
+                    <span>2032</span>
+                </div>
 
-            <p class="resepsi">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+                <p class="resepsi">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
 
-         <a href="index2.php" onclick="bukaUndangan(event)" style="text-decoration: none;">
-                <button class="open-btn">
-                    <span class="icon">✉</span> Buka Undangan
-                </button>
-            </a>
+                <a href="index2.php" onclick="bukaUndangan(event)" style="text-decoration: none;">
+                    <button class="open-btn">
+                        <span class="icon">✉</span> Buka Undangan
+                    </button>
+                </a>
 
         </div>
     </div>

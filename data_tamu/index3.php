@@ -12,9 +12,14 @@
 </head>
 <body>
     <div class="container">
-        <h1>Buku Tamu</h1>
+        <h1>Buku Tamu</h1><br><br>
 
-        <a href="../user/data_user.php">keluar</a>
+        <div class="navbar">
+                <div class="menu">
+                    <a href="../index.php">Undangan</a>
+                    <a href="../user/data_user.php">Data Admin</a>
+                </div>
+            </div><br><br>
             
         <table>
             <tr>

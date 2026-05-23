@@ -267,16 +267,15 @@ td a[href^="hapus2.php"]:hover {
         word-break: break-word; /* Mencegah email panjang merusak layout */
     }
 
-    /* Baris terakhir (kolom aksi/tombol) */
+    /* Baris terakhir */
     td:last-child {
         border-bottom: none;
         padding-top: 15px;
         display: flex;
         justify-content: flex-end;
-        gap: 8px; /* Jarak antar tombol edit & hapus */
+        gap: 8px; 
     }
 
-    /* Style untuk label cantik di sebelah kiri */
     td:before {
         content: attr(data-label); /* Mengambil label dinamis jika ada, atau pakai fallback di bawah */
         position: absolute;
@@ -285,13 +284,12 @@ td a[href^="hapus2.php"]:hover {
         width: 30%;
         text-align: left;
         font-weight: 600;
-        color: #bfa15f; /* Warna gold admin mewah */
+        color: #bfa15f; 
         font-size: 13px;
         text-transform: uppercase;
         letter-spacing: 0.5px;
     }
 
-    /* Fallback Selector isi Label jika kamu tidak pakai attribute 'data-label' di HTML */
     td:nth-of-type(1):before { content: "ID Admin"; }
     td:nth-of-type(2):before { content: "Nama"; }
     td:nth-of-type(3):before { content: "Email"; }

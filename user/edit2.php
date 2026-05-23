@@ -15,15 +15,14 @@
 </head>
 <body>
         <div class="container">
-                    <h1>Perbarui</h1>
-                        <form method="post">
-                            nama <input type="text" name="nama" VALUE="<?= $item['nama']; ?>">
-                            email <input type="text" name="email" VALUE="<?= $item['email']; ?>">
-                            password <input type="password" name="password" VALUE="<?= $item['password']; ?>">
+            <h1>Perbarui</h1>
+                <form method="post">
+                    nama <input type="text" name="nama" VALUE="<?= $item['nama']; ?>">
+                    email <input type="text" name="email" VALUE="<?= $item['email']; ?>">
+                    password <input type="password" name="password" VALUE="<?= $item['password']; ?>">
 
-                            <button type="submit" name="update">update</button>
-                        </form>
-                
+                    <button type="submit" name="update">update</button>
+                </form>
 
                 <?php
                     if(isset($_POST['update'])) {
